@@ -7,7 +7,193 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tushar-cr7/tushar-cr7/main/drawings/dark/g-001-cover.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tushar-cr7/tushar-cr7/main/drawings/light/g-001-cover.svg">
   <img width="100%" alt="Sheet G-001, cover. Tushar Joshi, engineer under construction. B.Tech CSE at SRM Institute of Science and Technology, class of 2028. Currently on site: REVORA, revenue recovery infrastructure where AI proposes and deterministic rules decide." src="https://raw.githubusercontent.com/tushar-cr7/tushar-cr7/main/drawings/dark/g-001-cover.svg">
-</picture>
+</picture><!-- ============================================================
+  PROFILE README: tushar-cr7/tushar-cr7
+  Before publishing, search for "YOUR_" and "VERIFY" and fix each one.
+  ============================================================ -->
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Tushar%20Joshi&fontSize=54&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=B.Tech%20CSE%20%C2%B7%20Backend%20%26%20Software%20Engineering&descSize=18&descAlignY=60&descColor=9fd3ff" alt="Tushar Joshi - B.Tech CSE, Backend and Software Engineering" />
+
+<a href="https://github.com/tushar-cr7">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=4FC3F7&center=true&vCenter=true&width=720&height=44&lines=Building+backend+systems+that+explain+their+decisions;Python+%C2%B7+FastAPI+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+Java+%C2%B7+C%2B%2B;Open+to+Summer+2027+SWE+%2F+Backend+internships" alt="Typing animation of my focus areas" />
+</a>
+
+<br/>
+
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://leetcode.com/u/YOUR_LEETCODE"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="YOUR_RESUME_LINK"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-Download-2C5364?style=for-the-badge&logo=readme&logoColor=white" alt="Resume"/></a>
+
+</div>
+
+<br/>
+
+## 👋 About me
+
+I'm a **3rd-year B.Tech CSE student at SRM Institute of Science and Technology (Class of 2028)**. I like building backend-heavy products where the logic is testable and every decision can be explained.
+
+| | |
+|---|---|
+| 🎯 **Looking for** | Backend / Software Engineering internships, **Summer 2027** |
+| 🧱 **Strongest at** | Python APIs, data-backed backends, clean TypeScript UIs, DSA in C++ |
+| 🔬 **Exploring** | ML-assisted decision systems, system design, testing and observability |
+| 📚 **Studying** | Data Structures & Algorithms, OOP, DBMS, Operating Systems |
+| 🛠️ **How I work** | Small commits, tests first where it counts, and READMEs that say what is *not* built yet |
+
+<br/>
+
+## 🧰 Tech stack
+
+<div align="center">
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=py,cpp,java,ts,js,html,css&perline=7" alt="Languages: Python, C++, Java, TypeScript, JavaScript, HTML, CSS"/>
+
+**Frontend & Desktop**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,electron&perline=5" alt="Frontend: React, Next.js, Tailwind, Vite, Electron"/>
+
+**Backend & Data**<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,sqlite&perline=3" alt="Backend and data: FastAPI, PostgreSQL, SQLite"/>
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,linux&perline=5" alt="Tools: Git, GitHub, VS Code, Vercel, Linux"/>
+
+</div>
+
+<br/>
+
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💸 [REVORA](https://github.com/tushar-cr7/REVORA)
+**Revenue-recovery system for merchants.** It finds failed, abandoned and overdue payments, then decides whether to retry, send a payment link, send a reminder, escalate, or deliberately do nothing.
+
+**Design idea:** *AI proposes, rules decide.* An ML layer (XGBoost) scores recovery odds and compares actions by expected value. A deterministic policy engine has the final say on retry caps, cooldowns, contact limits and value ceilings. Every action, including inaction, is audit-logged.
+
+`Python` `FastAPI` `PostgreSQL` `XGBoost` `Next.js` `Tailwind` `pytest`
+
+✅ Decision + policy engines, idempotency, audit log, event ingestion with dedupe, dashboard UI<br/>
+✅ 462 pytest tests <!-- VERIFY: the old profile said 22, the REVORA README says 462 -->
+🚧 Payments are simulated, and auth/multi-tenancy are not built yet
+
+</td>
+<td width="50%" valign="top">
+
+### ⏱️ [DailyFlow](https://github.com/tushar-cr7/DailyFlow) · [Website](https://daily-flow-website-three.vercel.app)
+**Local-first Windows desktop planner.** Pick one primary task a day, schedule the rest, run Pomodoro-style focus sessions, and track streaks, XP and analytics. All data stays on the device.
+
+**Highlights:** daily briefing and reflection, 7-day / 30-day / monthly analytics, glass-style themed UI, and a self-contained Windows installer (no Node.js needed).
+
+`Electron` `React 19` `TypeScript` `Vite` `Tailwind` `SQLite` `Vitest`
+
+✅ Shipped as a Windows installer<br/>
+✅ Companion marketing site deployed on Vercel
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧭 [A* Search Visualizer](https://github.com/tushar-cr7/A_star)
+**Interactive pathfinding demo.** Place walls, pick start and goal, and watch A* find the lowest-cost path.
+
+`Python` `Algorithms` `Heuristic search`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧊 [3D-Shearing](https://github.com/tushar-cr7/3D-Shearing)
+**Computer-graphics coursework published as a website.** A practical, visual demo of 3D shearing transformations.
+
+`Computer Graphics` `Web`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>📂 More projects (DSA, OOP, DBMS)</b></summary>
+<br/>
+
+| Project | What it is | Stack |
+|---|---|---|
+| [DSA-in-Cpp](https://github.com/tushar-cr7/DSA-in-Cpp) | 21 data structures and algorithms implemented from scratch | `C++` |
+| [Java-Finance-Tracker](https://github.com/tushar-cr7/Java-Finance-Tracker) | Console app to track income, expenses and balance using OOP concepts | `Java` |
+| [campus-apex](https://github.com/tushar-cr7/campus-apex) | Student-records manager | `Java` |
+| [Password-Manager-PY-](https://github.com/tushar-cr7/Password-Manager-PY-) | Simple password manager with file handling and basic encoding | `Python` |
+| [DBMS-SQL-Practice](https://github.com/tushar-cr7/DBMS-SQL-Practice) | SQL queries and core DBMS concepts | `SQL` |
+| [PalindromeCheckerApp](https://github.com/tushar-cr7/PalindromeCheckerApp) | Small app to check whether a number is a palindrome | `Java` |
+
+</details>
+
+<br/>
+
+## 📊 GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=tushar-cr7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tushar-cr7&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=tushar-cr7&theme=tokyonight&hide_border=true&background=0d1117" alt="Contribution streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tushar-cr7&theme=tokyo-night&hide_border=true&bg_color=0d1117" alt="Contribution activity graph"/>
+
+<!-- Snake animation: needs the workflow in the master prompt, which writes to the "output" branch -->
+<img src="https://raw.githubusercontent.com/tushar-cr7/tushar-cr7/output/github-snake-dark.svg" alt="Contribution snake animation"/>
+
+</div>
+
+<br/>
+
+## 🧠 Problem solving
+
+<div align="center">
+
+<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats"/>
+
+</div>
+
+I practise DSA in **C++** (21 structures and algorithms in [DSA-in-Cpp](https://github.com/tushar-cr7/DSA-in-Cpp)) and use LeetCode to keep arrays, graphs, DP and trees sharp.
+
+<br/>
+
+## 🧭 Roadmap
+
+- [x] Ship a desktop app with an installer (**DailyFlow**)
+- [x] Build a backend with a decision engine, policy gate and audit trail (**REVORA**)
+- [ ] Add authentication and multi-tenancy to REVORA
+- [ ] Connect a real payment provider in test mode
+- [ ] Add CI, containerisation and basic observability to my main projects
+- [ ] Contribute to an open-source project
+
+<br/>
+
+## 🎓 Education
+
+**B.Tech, Computer Science & Engineering**, SRM Institute of Science and Technology · 2028
+
+<br/>
+
+## 📫 Let's connect
+
+I'm actively looking for **Summer 2027 internships** in backend and software engineering. The fastest way to reach me is email.
+
+<div align="center">
+
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-YOUR_EMAIL-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-YOUR_LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt=""/>
+
+</div>
+
 
 <p align="center">
   <b>Tushar Joshi</b> · B.Tech CSE, SRM IST · class of 2028 · open to backend / SWE internships, summer 2027 → <a href="#x-900">X-900</a><br>

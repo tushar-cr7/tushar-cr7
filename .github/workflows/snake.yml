@@ -1,0 +1,39 @@
+# Draws the contribution calendar as an animated snake and publishes two SVGs
+# (light + dark) to the "output" branch, which README.md embeds.
+# Run it once by hand after the first commit: Actions -> "Contribution snake" -> Run workflow.
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: "41 0 * * *" # daily at 00:41 UTC (06:11 IST)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate the snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#0f2027&color_dots=#ebedf0,#b8e2f2,#6cc4e6,#2c8fb0,#2c5364
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#4FC3F7&color_dots=#161b22,#0f3a48,#16607a,#2389ab,#36acd6
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "chore: update contribution snake"
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

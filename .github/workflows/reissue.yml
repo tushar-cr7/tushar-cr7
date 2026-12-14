@@ -1,8 +1,9 @@
-name: reissue drawing set
+
+name: Redraw profile
 
 on:
   schedule:
-    - cron: "23 2 * * *"
+    - cron: "23 2 * * *" # daily at 02:23 UTC (07:53 IST)
   workflow_dispatch:
   push:
     branches: [main]
@@ -12,29 +13,30 @@ permissions:
   contents: write
 
 concurrency:
-  group: reissue
+  group: redraw
   cancel-in-progress: false
 
 jobs:
-  reissue:
+  redraw:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Redraw every sheet from live data
+      - name: Draw every sheet from live data
         run: python tools/draw.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Commit only if a sheet changed
+      - name: Commit only if something changed
         run: |
-          git add drawings data
+          git add assets data README.md
           if git diff --cached --quiet; then
-            echo "No change - set stays at its current revision."
+            echo "No change."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: reissue drawing set from live data"
+          git commit -m "chore: redraw profile from live data"
           git push

@@ -127,7 +127,7 @@ I'm a 3rd-year B.Tech CSE student at SRM Institute of Science and Technology who
 </picture>
 
 <!-- telemetry:start -->
-<sub>LeetCode: <b>205</b> solved (65 easy · 103 medium · 37 hard) · C++ 106, Python3 100 · best 2026 streak 27 days · data to 2026-12-08 &nbsp;|&nbsp; GitHub: 12 public repos · latest commit <code>0554b6e</code> in REVORA on 2026-10-31</sub>
+<sub>LeetCode: <b>208</b> solved (66 easy · 104 medium · 38 hard) · C++ 109, Python3 100 · best 2026 streak 27 days · data to 2026-12-14 &nbsp;|&nbsp; GitHub: 12 public repos · latest commit <code>0554b6e</code> in REVORA on 2026-10-31</sub>
 <!-- telemetry:end -->
 
 <picture>

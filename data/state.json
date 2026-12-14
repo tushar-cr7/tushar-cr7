@@ -1,6 +1,6 @@
 {
   "github": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-14",
     "latest": {
       "date": "2026-10-31",
       "message": "feat: add Phase 3 workspace foundation and isolation checkpoint",
@@ -67,12 +67,13 @@
       {
         "language": "Python",
         "name": "tushar-cr7",
-        "pushed_at": "2026-12-11"
+        "pushed_at": "2026-12-14"
       }
     ]
   },
   "leetcode": {
-    "active_days": 115,
+    "active_days": 117,
+    "as_of": "2026-12-14",
     "calendar": {
       "2026-07-24": 1,
       "2026-08-01": 2,
@@ -188,14 +189,16 @@
       "2026-12-05": 1,
       "2026-12-06": 1,
       "2026-12-07": 1,
-      "2026-12-08": 1
+      "2026-12-08": 1,
+      "2026-12-11": 3,
+      "2026-12-13": 1
     },
-    "easy": 65,
-    "hard": 37,
+    "easy": 66,
+    "hard": 38,
     "languages": [
       [
         "C++",
-        106
+        109
       ],
       [
         "Python3",
@@ -203,8 +206,8 @@
       ]
     ],
     "max_streak": 27,
-    "medium": 103,
-    "total": 205,
+    "medium": 104,
+    "total": 208,
     "year": 2026
   }
 }

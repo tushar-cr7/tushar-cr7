@@ -18,7 +18,9 @@
 
 ## ~/about
 
-I'm a 3rd-year B.Tech CSE student at SRM Institute of Science and Technology who builds backend-heavy software with tests and an honest list of what isn't done yet. The graphics on this page are drawn by [`tools/draw.py`](https://github.com/tushar-cr7/tushar-cr7/blob/main/tools/draw.py) from my GitHub and LeetCode data and redrawn every day.
+### About Me
+
+Computer Science Engineering student at SRMIST focused on **software engineering, AI-driven development, and problem-solving**. Passionate about building technical expertise, exploring emerging technologies, and continuously growing as an engineer.
 
 <table>
   <tr><td><b>Looking for</b></td><td>Backend / Software Engineering internships, <b>Summer 2027</b></td></tr>

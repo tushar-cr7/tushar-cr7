@@ -1,6 +1,78 @@
 {
+  "github": {
+    "as_of": "2026-12-11",
+    "latest": {
+      "date": "2026-10-31",
+      "message": "feat: add Phase 3 workspace foundation and isolation checkpoint",
+      "repo": "REVORA",
+      "sha": "0554b6e"
+    },
+    "public_repos": 12,
+    "repos": [
+      {
+        "language": null,
+        "name": "3D-Shearing",
+        "pushed_at": "2026-05-04"
+      },
+      {
+        "language": "Python",
+        "name": "A_star",
+        "pushed_at": "2026-04-09"
+      },
+      {
+        "language": "Java",
+        "name": "campus-apex",
+        "pushed_at": "2025-10-18"
+      },
+      {
+        "language": "TypeScript",
+        "name": "DailyFlow",
+        "pushed_at": "2026-08-12"
+      },
+      {
+        "language": "TypeScript",
+        "name": "DailyFlow-Website",
+        "pushed_at": "2026-08-14"
+      },
+      {
+        "language": null,
+        "name": "DBMS-SQL-Practice",
+        "pushed_at": "2025-12-26"
+      },
+      {
+        "language": "C++",
+        "name": "DSA-in-Cpp",
+        "pushed_at": "2025-12-26"
+      },
+      {
+        "language": "Java",
+        "name": "Java-Finance-Tracker",
+        "pushed_at": "2025-12-26"
+      },
+      {
+        "language": "Java",
+        "name": "PalindromeCheckerApp",
+        "pushed_at": "2026-02-25"
+      },
+      {
+        "language": "Python",
+        "name": "Password-Manager-PY-",
+        "pushed_at": "2025-12-28"
+      },
+      {
+        "language": "TypeScript",
+        "name": "REVORA",
+        "pushed_at": "2026-10-31"
+      },
+      {
+        "language": "Python",
+        "name": "tushar-cr7",
+        "pushed_at": "2026-12-11"
+      }
+    ]
+  },
   "leetcode": {
-    "active_days": 116,
+    "active_days": 115,
     "calendar": {
       "2026-07-24": 1,
       "2026-08-01": 2,
@@ -116,15 +188,14 @@
       "2026-12-05": 1,
       "2026-12-06": 1,
       "2026-12-07": 1,
-      "2026-12-08": 1,
-      "2026-12-11": 3
+      "2026-12-08": 1
     },
     "easy": 65,
-    "hard": 38,
+    "hard": 37,
     "languages": [
       [
         "C++",
-        108
+        106
       ],
       [
         "Python3",
@@ -132,14 +203,8 @@
       ]
     ],
     "max_streak": 27,
-    "medium": 104,
-    "total": 207,
+    "medium": 103,
+    "total": 205,
     "year": 2026
-  },
-  "revora": {
-    "commits": 6,
-    "date": "2026-10-31",
-    "message": "feat: add Phase 3 workspace foundation and isolation checkpoint",
-    "sha": "0554b6e"
   }
 }

@@ -1,13 +1,13 @@
 {
   "github": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "latest": {
-      "date": "2026-12-14",
-      "message": "Add files via upload",
-      "repo": "REVORA",
-      "sha": "368cc74"
+      "date": "2026-12-17",
+      "message": "docs: add spec and ADR-001",
+      "repo": "heisenscope",
+      "sha": "706a320"
     },
-    "public_repos": 12,
+    "public_repos": 13,
     "repos": [
       {
         "language": null,
@@ -45,6 +45,11 @@
         "pushed_at": "2025-12-26"
       },
       {
+        "language": null,
+        "name": "heisenscope",
+        "pushed_at": "2026-12-17"
+      },
+      {
         "language": "Java",
         "name": "Java-Finance-Tracker",
         "pushed_at": "2025-12-26"
@@ -67,13 +72,13 @@
       {
         "language": "Python",
         "name": "tushar-cr7",
-        "pushed_at": "2026-12-17"
+        "pushed_at": "2026-12-18"
       }
     ]
   },
   "leetcode": {
-    "active_days": 119,
-    "as_of": "2026-12-17",
+    "active_days": 120,
+    "as_of": "2026-12-18",
     "calendar": {
       "2026-07-24": 1,
       "2026-08-01": 2,
@@ -193,14 +198,15 @@
       "2026-12-11": 3,
       "2026-12-13": 1,
       "2026-12-14": 1,
-      "2026-12-16": 1
+      "2026-12-16": 1,
+      "2026-12-17": 1
     },
     "easy": 66,
     "hard": 39,
     "languages": [
       [
         "C++",
-        111
+        112
       ],
       [
         "Python3",
@@ -208,8 +214,8 @@
       ]
     ],
     "max_streak": 27,
-    "medium": 105,
-    "total": 210,
+    "medium": 106,
+    "total": 211,
     "year": 2026
   }
 }

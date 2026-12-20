@@ -1,13 +1,13 @@
 {
   "github": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "latest": {
-      "date": "2026-12-17",
-      "message": "docs: add spec and ADR-001",
-      "repo": "heisenscope",
-      "sha": "706a320"
+      "date": "2026-12-19",
+      "message": "docs: record public history provenance mapping",
+      "repo": "heisenscope-flaky-zoo",
+      "sha": "b4d61ad"
     },
-    "public_repos": 13,
+    "public_repos": 14,
     "repos": [
       {
         "language": null,
@@ -45,9 +45,14 @@
         "pushed_at": "2025-12-26"
       },
       {
-        "language": null,
+        "language": "TypeScript",
         "name": "heisenscope",
-        "pushed_at": "2026-12-17"
+        "pushed_at": "2026-12-19"
+      },
+      {
+        "language": "JavaScript",
+        "name": "heisenscope-flaky-zoo",
+        "pushed_at": "2026-12-19"
       },
       {
         "language": "Java",
@@ -72,13 +77,13 @@
       {
         "language": "Python",
         "name": "tushar-cr7",
-        "pushed_at": "2026-12-19"
+        "pushed_at": "2026-12-20"
       }
     ]
   },
   "leetcode": {
-    "active_days": 121,
-    "as_of": "2026-12-19",
+    "active_days": 122,
+    "as_of": "2026-12-20",
     "calendar": {
       "2026-07-24": 1,
       "2026-08-01": 2,
@@ -200,14 +205,15 @@
       "2026-12-14": 1,
       "2026-12-16": 1,
       "2026-12-17": 1,
-      "2026-12-18": 1
+      "2026-12-18": 1,
+      "2026-12-19": 2
     },
-    "easy": 66,
+    "easy": 67,
     "hard": 40,
     "languages": [
       [
         "C++",
-        113
+        114
       ],
       [
         "Python3",
@@ -216,7 +222,7 @@
     ],
     "max_streak": 27,
     "medium": 106,
-    "total": 212,
+    "total": 213,
     "year": 2026
   }
 }

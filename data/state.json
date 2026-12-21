@@ -1,11 +1,11 @@
 {
   "github": {
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "latest": {
-      "date": "2026-12-19",
-      "message": "docs: record public history provenance mapping",
-      "repo": "heisenscope-flaky-zoo",
-      "sha": "b4d61ad"
+      "date": "2026-12-20",
+      "message": "fix: recover MongoDB readiness after initial connection failure",
+      "repo": "heisenscope",
+      "sha": "06866bb"
     },
     "public_repos": 14,
     "repos": [
@@ -47,7 +47,7 @@
       {
         "language": "TypeScript",
         "name": "heisenscope",
-        "pushed_at": "2026-12-19"
+        "pushed_at": "2026-12-20"
       },
       {
         "language": "JavaScript",
@@ -77,13 +77,13 @@
       {
         "language": "Python",
         "name": "tushar-cr7",
-        "pushed_at": "2026-12-20"
+        "pushed_at": "2026-12-21"
       }
     ]
   },
   "leetcode": {
-    "active_days": 122,
-    "as_of": "2026-12-20",
+    "active_days": 123,
+    "as_of": "2026-12-21",
     "calendar": {
       "2026-07-24": 1,
       "2026-08-01": 2,
@@ -206,14 +206,15 @@
       "2026-12-16": 1,
       "2026-12-17": 1,
       "2026-12-18": 1,
-      "2026-12-19": 2
+      "2026-12-19": 2,
+      "2026-12-20": 1
     },
     "easy": 67,
     "hard": 40,
     "languages": [
       [
         "C++",
-        114
+        115
       ],
       [
         "Python3",
@@ -221,8 +222,8 @@
       ]
     ],
     "max_streak": 27,
-    "medium": 106,
-    "total": 213,
+    "medium": 107,
+    "total": 214,
     "year": 2026
   }
 }

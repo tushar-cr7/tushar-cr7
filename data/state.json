@@ -1,6 +1,6 @@
 {
   "github": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "latest": {
       "date": "2026-12-20",
       "message": "fix: recover MongoDB readiness after initial connection failure",
@@ -77,13 +77,13 @@
       {
         "language": "Python",
         "name": "tushar-cr7",
-        "pushed_at": "2026-12-22"
+        "pushed_at": "2026-12-23"
       }
     ]
   },
   "leetcode": {
-    "active_days": 124,
-    "as_of": "2026-12-22",
+    "active_days": 125,
+    "as_of": "2026-12-23",
     "calendar": {
       "2026-07-24": 1,
       "2026-08-01": 2,
@@ -208,14 +208,15 @@
       "2026-12-18": 1,
       "2026-12-19": 2,
       "2026-12-20": 1,
-      "2026-12-21": 1
+      "2026-12-21": 1,
+      "2026-12-22": 1
     },
-    "easy": 67,
+    "easy": 68,
     "hard": 41,
     "languages": [
       [
         "C++",
-        116
+        117
       ],
       [
         "Python3",
@@ -224,7 +225,7 @@
     ],
     "max_streak": 27,
     "medium": 107,
-    "total": 215,
+    "total": 216,
     "year": 2026
   }
 }

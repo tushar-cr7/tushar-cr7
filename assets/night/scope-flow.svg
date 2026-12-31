@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="188" viewBox="0 0 720 188" role="img" aria-labelledby="title"><title id="title">Failures on runs 7 and 12</title>
+<style>@media (prefers-reduced-motion:no-preference){@keyframes sweep{0%{transform:translateX(0)}90%,100%{transform:translateX(646px)}}.sweep{animation:sweep 7s steps(19) infinite}}</style>
+<path fill="#090a27" d="M0 0h720v188h-720Z"/>
+<path fill="#52eef8" d="M0 0h720v4h-720Z"/>
+<g transform="translate(24 24) scale(3)" class=""><path fill="#52eef8" d="M1 0h3v1h-3ZM6 0h1v1h-1ZM10 0h1v1h-1ZM12 0h5v1h-5ZM25 0h4v1h-4ZM31 0h3v1h-3ZM36 0h1v1h-1ZM40 0h1v1h-1ZM42 0h1v1h-1ZM46 0h1v1h-1ZM48 0h5v1h-5ZM54 0h5v1h-5ZM0 1h1v1h-1ZM4 1h1v1h-1ZM6 1h2v1h-2ZM10 1h1v1h-1ZM12 1h1v1h-1ZM24 1h1v1h-1ZM30 1h1v1h-1ZM34 1h1v1h-1ZM36 1h2v1h-2ZM39 1h2v1h-2ZM42 1h2v1h-2ZM45 1h2v1h-2ZM50 1h1v1h-1ZM56 1h1v1h-1ZM0 2h1v1h-1ZM4 2h1v1h-1ZM6 2h1v1h-1ZM8 2h1v1h-1ZM10 2h1v1h-1ZM12 2h1v1h-1ZM24 2h1v1h-1ZM30 2h1v1h-1ZM34 2h1v1h-1ZM36 2h1v1h-1ZM38 2h1v1h-1ZM40 2h1v1h-1ZM42 2h1v1h-1ZM44 2h1v1h-1ZM46 2h1v1h-1ZM50 2h1v1h-1ZM56 2h1v1h-1ZM0 3h1v1h-1ZM4 3h1v1h-1ZM6 3h1v1h-1ZM9 3h2v1h-2ZM12 3h4v1h-4ZM24 3h1v1h-1ZM30 3h1v1h-1ZM34 3h1v1h-1ZM36 3h1v1h-1ZM38 3h1v1h-1ZM40 3h1v1h-1ZM42 3h1v1h-1ZM44 3h1v1h-1ZM46 3h1v1h-1ZM50 3h1v1h-1ZM56 3h1v1h-1ZM0 4h1v1h-1ZM4 4h1v1h-1ZM6 4h1v1h-1ZM10 4h1v1h-1ZM12 4h1v1h-1ZM24 4h1v1h-1ZM30 4h1v1h-1ZM34 4h1v1h-1ZM36 4h1v1h-1ZM40 4h1v1h-1ZM42 4h1v1h-1ZM46 4h1v1h-1ZM50 4h1v1h-1ZM56 4h1v1h-1ZM0 5h1v1h-1ZM4 5h1v1h-1ZM6 5h1v1h-1ZM10 5h1v1h-1ZM12 5h1v1h-1ZM24 5h1v1h-1ZM30 5h1v1h-1ZM34 5h1v1h-1ZM36 5h1v1h-1ZM40 5h1v1h-1ZM42 5h1v1h-1ZM46 5h1v1h-1ZM50 5h1v1h-1ZM56 5h1v1h-1ZM1 6h3v1h-3ZM6 6h1v1h-1ZM10 6h1v1h-1ZM12 6h5v1h-5ZM25 6h4v1h-4ZM31 6h3v1h-3ZM36 6h1v1h-1ZM40 6h1v1h-1ZM42 6h1v1h-1ZM46 6h1v1h-1ZM48 6h5v1h-5ZM56 6h1v1h-1Z"/></g>
+<text x="696" y="46" font-family="Consolas,Menlo,monospace" font-size="25" font-weight="700" text-anchor="end" fill="#fff5dc">20 RUNS</text>
+<path fill="#52eef8" d="M32 111h15v15h-15Z"/>
+<path fill="#52eef8" d="M66 111h15v15h-15Z"/>
+<path fill="#52eef8" d="M100 111h15v15h-15Z"/>
+<path fill="#52eef8" d="M134 111h15v15h-15Z"/>
+<path fill="#52eef8" d="M168 111h15v15h-15Z"/>
+<path fill="#52eef8" d="M202 111h15v15h-15Z"/>
+<path fill="#ff6979" d="M236 73h15v53h-15Z"/>
+<text x="243" y="166" font-family="Consolas,Menlo,monospace" font-size="28" font-weight="700" text-anchor="middle" fill="#fff5dc">7</text>
+<path fill="#52eef8" d="M270 111h15v15h-15Z"/>
+<path fill="#52eef8" d="M304 111h15v15h-15Z"/>
+<path fill="#52eef8" d="M338 111h15v15h-15Z"/>
+<path fill="#52eef8" d="M372 111h15v15h-15Z"/>
+<path fill="#ff6979" d="M406 73h15v53h-15Z"/>
+<text x="413" y="166" font-family="Consolas,Menlo,monospace" font-size="28" font-weight="700" text-anchor="middle" fill="#fff5dc">12</text>
+<path fill="#52eef8" d="M440 111h15v15h-15Z"/>
+<path fill="#52eef8" d="M474 111h15v15h-15Z"/>
+<path fill="#52eef8" d="M508 111h15v15h-15Z"/>
+<path fill="#52eef8" d="M542 111h15v15h-15Z"/>
+<path fill="#52eef8" d="M576 111h15v15h-15Z"/>
+<path fill="#52eef8" d="M610 111h15v15h-15Z"/>
+<path fill="#52eef8" d="M644 111h15v15h-15Z"/>
+<path fill="#52eef8" d="M678 111h15v15h-15Z"/>
+<path fill="#635d8f" d="M23 132h674v3h-674Z"/>
+<text x="24" y="166" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="700" text-anchor="start" fill="#52eef8">PASS</text>
+<text x="694" y="166" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="700" text-anchor="end" fill="#ff6979">FAIL</text>
+<g class="sweep"><path fill="#fff5dc" d="M36 60h4v78h-4Z"/></g>
+</svg>

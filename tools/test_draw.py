@@ -32,7 +32,9 @@ class Profile(unittest.TestCase):
             if '@keyframes' in body:
                 motion.add(file.stem)
                 self.assertIn('prefers-reduced-motion:no-preference', body)
-        self.assertEqual(motion, {'trace','hero','gate'})
+        self.assertEqual(motion, {name+suffix for name in ('trace','hero','gate') for suffix in ('','-small')})
+        for name in motion:
+            self.assertNotIn('<style>', files[draw.OUT/(name+'-still.svg')])
         for file in re.findall(r'(?:src|srcset)="\./(.*?)"',self.text):
             self.assertIn(draw.ROOT / file, files)
 

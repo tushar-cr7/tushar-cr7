@@ -125,7 +125,7 @@ def sky(rng, w, h, amount):
     return path(''.join(stars), 'none', BONE, 1.6, 'opacity=".7"')
 
 
-def hero():
+def hero(compact=False):
     r = Random(77)
     a = [sky(r,1080,360,260),
          dot(883,206,160,ORANGE),
@@ -141,14 +141,15 @@ def hero():
           '<g transform="translate(805 214)">'+dish()+'</g>',
           terrain(r,[(0,476),(177,496),(288,481),(488,453),(567,457),(722,416),(810,422),(930,418),(1080,365)],520, INK, '#284047',5),
           wordmark(),
-          label(49,57,'BACKEND  /  DEVELOPER TOOLS',23,MINT,mono=True,spacing=1.7),
-          label(50,416,'SUMMER 2027',25,ORANGE,mono=True),
-          label(214,416,'/',25,MINT,mono=True),
-          label(240,416,'INTERNSHIPS',25,BONE,mono=True),
+          label(49,57,'BACKEND / DEV TOOLS' if compact else 'BACKEND  /  DEVELOPER TOOLS',
+                37 if compact else 23,MINT,mono=True,spacing=1.7),
+          label(50,421 if compact else 416,'SUMMER 2027',41 if compact else 25,'#ff8954',mono=True),
           path('M50 449H342', 'none','#66847f',1.6),
           path('M50 449H98', 'none',ORANGE,4),
           path('M594 9L732 93','none',MINT,1.5, 'stroke-dasharray="2 7"'),
           star(609,18,10,BONE)]
+    if not compact:
+        a += [label(214,416,'/',25,MINT,mono=True), label(240,416,'INTERNSHIPS',25,BONE,mono=True)]
     for i in range(3):
         a.append(path('M609 18L731 93','none',BONE,4,
                       f'pathLength="100" stroke-linecap="round" stroke-dasharray="5 110" stroke-dashoffset="5" class="pulse p{i}"'))

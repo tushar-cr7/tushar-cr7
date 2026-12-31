@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 252" width="840" height="252" role="img" aria-labelledby="title"><title id="title">Flaky Zoo, cohort h00. The scheduling test failed on runs 7 and 12 of 20.</title>
+<style>@media (prefers-reduced-motion:no-preference){@keyframes scan{0%{transform:translateX(0)}84%,100%{transform:translateX(760px)}}.scan{animation:scan 8s linear infinite}}</style>
+<path fill="#0b1a22" d="M0 0H840V252H0Z"/>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#243b41" stroke-width="1"/></pattern></defs>
+<path d="M0 0H840V252H0Z" fill="url(#grid)" stroke="none" stroke-width="1" />
+<text x="28" y="40" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="600" letter-spacing="0" text-anchor="start" fill="#fff2d5">20 runs on one commit</text>
+<text x="812" y="39" font-family="Consolas,Menlo,monospace" font-size="29" font-weight="600" letter-spacing="0" text-anchor="end" fill="#98e1d1">H00</text>
+<path d="M26 60H814M26 198H814" fill="none" stroke="#50716f" stroke-width="1" />
+<circle cx="40" cy="165" r="6" fill="#98e1d1" />
+<text x="40" y="236" font-family="Consolas,Menlo,monospace" font-size="30" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#fff2d5">01</text>
+<circle cx="80" cy="165" r="6" fill="#98e1d1" />
+<circle cx="120" cy="165" r="6" fill="#98e1d1" />
+<circle cx="160" cy="165" r="6" fill="#98e1d1" />
+<circle cx="200" cy="165" r="6" fill="#98e1d1" />
+<circle cx="240" cy="165" r="6" fill="#98e1d1" />
+<path d="M280 109V200" fill="none" stroke="#ff642e" stroke-width="1.4" stroke-dasharray="3 5"/>
+<path d="M280 89l11 11-11 11-11-11Z" fill="#ff642e" stroke="none" stroke-width="1" />
+<text x="258" y="108" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" letter-spacing="0" text-anchor="end" fill="#ff9863">Suspected</text>
+<text x="280" y="236" font-family="Consolas,Menlo,monospace" font-size="30" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#fff2d5">07</text>
+<circle cx="320" cy="165" r="6" fill="#98e1d1" />
+<circle cx="360" cy="165" r="6" fill="#98e1d1" />
+<circle cx="400" cy="165" r="6" fill="#98e1d1" />
+<circle cx="440" cy="165" r="6" fill="#98e1d1" />
+<path d="M480 109V200" fill="none" stroke="#ff642e" stroke-width="1.4" stroke-dasharray="3 5"/>
+<path d="M480 89l11 11-11 11-11-11Z" fill="#ff642e" stroke="none" stroke-width="1" />
+<text x="502" y="108" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" letter-spacing="0" text-anchor="start" fill="#ff9863">Flaky</text>
+<text x="480" y="236" font-family="Consolas,Menlo,monospace" font-size="30" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#fff2d5">12</text>
+<circle cx="520" cy="165" r="6" fill="#98e1d1" />
+<circle cx="560" cy="165" r="6" fill="#98e1d1" />
+<circle cx="600" cy="165" r="6" fill="#98e1d1" />
+<circle cx="640" cy="165" r="6" fill="#98e1d1" />
+<circle cx="680" cy="165" r="6" fill="#98e1d1" />
+<circle cx="720" cy="165" r="6" fill="#98e1d1" />
+<circle cx="760" cy="165" r="6" fill="#98e1d1" />
+<circle cx="800" cy="165" r="6" fill="#98e1d1" />
+<text x="800" y="236" font-family="Consolas,Menlo,monospace" font-size="30" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#fff2d5">20</text>
+<path d="M20 165H58H98H138H178H218H258H264L271 178L280 100L289 184L296 165H338H378H418H458H464L471 178L480 100L489 184L496 165H538H578H618H658H698H738H778H818H820" fill="none" stroke="#98e1d1" stroke-width="3" stroke-linejoin="round"/>
+<g class="scan"><path d="M40 62V197" fill="none" stroke="#98e1d1" stroke-width="2" /><path d="M33 62H47L40 71Z" fill="#98e1d1" stroke="none" stroke-width="1" /></g>
+</svg>

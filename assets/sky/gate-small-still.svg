@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 261" width="840" height="261" role="img" aria-labelledby="title"><title id="title">Example retry two hours after the last attempt. The six-hour cooldown blocks it and the denial is logged.</title>
+
+<path fill="#faeac9" d="M0 0H840V261H0Z"/>
+<text x="26" y="36" font-family="Consolas,Menlo,monospace" font-size="29" font-weight="600" letter-spacing="0" text-anchor="start" fill="#061119">RETRY REQUEST</text>
+<text x="814" y="36" font-family="Consolas,Menlo,monospace" font-size="29" font-weight="600" letter-spacing="0" text-anchor="end" fill="#061119">POLICY CHECK</text>
+<path d="M26 51H286M554 51H814" fill="none" stroke="#978e72" stroke-width="1" />
+<text x="26" y="108" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="700" letter-spacing="-2" text-anchor="start" fill="#061119">2 hours</text>
+<text x="28" y="143" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="400" letter-spacing="0" text-anchor="start" fill="#061119">since last retry</text>
+<text x="812" y="108" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="700" letter-spacing="-2" text-anchor="end" fill="#ae3614">Blocked</text>
+<text x="812" y="143" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="400" letter-spacing="0" text-anchor="end" fill="#061119">record denial</text>
+<ellipse cx="452" cy="113" rx="65" ry="90" fill="#061119" stroke="#faeac9" stroke-width="1.8"/>
+<ellipse cx="445" cy="113" rx="65" ry="90" fill="#061119" stroke="#faeac9" stroke-width="1.8"/>
+<ellipse cx="438" cy="113" rx="65" ry="90" fill="#061119" stroke="#faeac9" stroke-width="1.8"/>
+<ellipse cx="431" cy="113" rx="65" ry="90" fill="#061119" stroke="#faeac9" stroke-width="1.8"/>
+<ellipse cx="424" cy="113" rx="65" ry="90" fill="#061119" stroke="#faeac9" stroke-width="1.8"/>
+<ellipse cx="417" cy="113" rx="65" ry="90" fill="#061119" stroke="#faeac9" stroke-width="1.8"/>
+<ellipse cx="410" cy="113" rx="65" ry="90" fill="#061119" stroke="#faeac9" stroke-width="1.8"/>
+<ellipse cx="403" cy="113" rx="65" ry="90" fill="#061119" stroke="#faeac9" stroke-width="1.8"/>
+<ellipse cx="396" cy="113" rx="65" ry="90" fill="#061119" stroke="#faeac9" stroke-width="1.8"/>
+<ellipse cx="393" cy="113" rx="65" ry="89.7" fill="#ff642e"/>
+<ellipse cx="393" cy="113" rx="53" ry="73.14" fill="#061119"/>
+<ellipse cx="393" cy="113" rx="46" ry="63.48" fill="#faeac9"/>
+<ellipse cx="393" cy="113" rx="43" ry="59.34" fill="#061119"/>
+<path d="M447.0 113.0L454.0 113.0" fill="none" stroke="#061119" stroke-width="4" />
+<path d="M446.3 124.7L453.2 126.1" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M444.4 136.2L451.0 139.0" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M441.1 147.0L447.4 151.1" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M436.7 157.1L442.4 162.4" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M431.2 166.0L436.1 172.4" fill="none" stroke="#061119" stroke-width="4" />
+<path d="M424.7 173.7L428.9 181.0" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M417.5 179.8L420.7 187.8" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M409.7 184.3L411.9 192.9" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M401.4 187.1L402.5 196.0" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M393.0 188.0L393.0 197.0" fill="none" stroke="#061119" stroke-width="4" />
+<path d="M384.6 187.1L383.5 196.0" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M376.3 184.3L374.1 192.9" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M368.5 179.8L365.3 187.8" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M361.3 173.7L357.1 181.0" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M354.8 166.0L349.9 172.4" fill="none" stroke="#061119" stroke-width="4" />
+<path d="M349.3 157.1L343.6 162.4" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M344.9 147.0L338.6 151.1" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M341.6 136.2L335.0 139.0" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M339.7 124.7L332.8 126.1" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M339.0 113.0L332.0 113.0" fill="none" stroke="#061119" stroke-width="4" />
+<path d="M339.7 101.3L332.8 99.9" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M341.6 89.8L335.0 87.0" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M344.9 79.0L338.6 74.9" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M349.3 68.9L343.6 63.6" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M354.8 60.0L349.9 53.6" fill="none" stroke="#061119" stroke-width="4" />
+<path d="M361.3 52.3L357.1 45.0" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M368.5 46.2L365.3 38.2" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M376.3 41.7L374.1 33.1" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M384.6 38.9L383.5 30.0" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M393.0 38.0L393.0 29.0" fill="none" stroke="#061119" stroke-width="4" />
+<path d="M401.4 38.9L402.5 30.0" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M409.7 41.7L411.9 33.1" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M417.5 46.2L420.7 38.2" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M424.7 52.3L428.9 45.0" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M431.2 60.0L436.1 53.6" fill="none" stroke="#061119" stroke-width="4" />
+<path d="M436.7 68.9L442.4 63.6" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M441.1 79.0L447.4 74.9" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M444.4 89.8L451.0 87.0" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M446.3 101.3L453.2 99.9" fill="none" stroke="#061119" stroke-width="2" />
+<path d="M435.0 113.0L393.0 94.0" fill="none" stroke="#9a9983" stroke-width="1.6" />
+<path d="M422.7 154.7L402.9 99.6" fill="none" stroke="#9a9983" stroke-width="1.6" />
+<path d="M393.0 172.0L407.0 113.0" fill="none" stroke="#9a9983" stroke-width="1.6" />
+<path d="M363.3 154.7L402.9 126.4" fill="none" stroke="#9a9983" stroke-width="1.6" />
+<path d="M351.0 113.0L393.0 132.0" fill="none" stroke="#9a9983" stroke-width="1.6" />
+<path d="M363.3 71.3L383.1 126.4" fill="none" stroke="#9a9983" stroke-width="1.6" />
+<path d="M393.0 54.0L379.0 113.0" fill="none" stroke="#9a9983" stroke-width="1.6" />
+<path d="M422.7 71.3L383.1 99.6" fill="none" stroke="#9a9983" stroke-width="1.6" />
+<path d="M26 171H208C258 171 260 113 310 113H391" fill="none" stroke="#061119" stroke-width="4" />
+<path d="M26 171H208C258 171 260 113 310 113H391" fill="none" stroke="#ff642e" stroke-width="7" pathLength="100" class="request" stroke-linecap="round"/>
+<circle cx="393" cy="113" r="22" fill="#ff642e" />
+<path d="M381 113H405" fill="none" stroke="#061119" stroke-width="6" />
+<path d="M516 113C574 113 563 171 627 171H813" fill="none" stroke="#ae3614" stroke-width="3" stroke-dasharray="7 6"/>
+<path d="M804 162L814 171L804 180" fill="none" stroke="#ae3614" stroke-width="4" />
+<text x="421" y="238" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" letter-spacing="0" text-anchor="middle" fill="#061119">6 h cooldown</text>
+<text x="27" y="238" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" letter-spacing="0" text-anchor="start" fill="#061119">XGBoost</text>
+<text x="813" y="238" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" letter-spacing="0" text-anchor="end" fill="#061119">Audit log</text>
+</svg>

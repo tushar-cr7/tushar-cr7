@@ -149,10 +149,15 @@ def render(state, readme):
     if readme.count(START) != 1 or readme.count(END) != 1 or readme.index(END) < readme.index(START):
         raise ValueError('missing, reversed or duplicate telemetry markers')
     new_text = readme.split(START)[0]+START+'\n'+summary(state)+'\n'+END+readme.split(END)[1]
-    sheets = {'hero':observatory.hero(), 'trace':plates.trace(), 'gate':plates.gate(),
-              'routes':plates.routes(), 'routes-small':plates.routes(True),
+    sheets = {'routes':plates.routes(), 'routes-small':plates.routes(True),
               'activity':plates.activity(state), 'activity-small':plates.activity(state,True),
               'close':observatory.close()}
+    # Prefer static files at the HTML level as well as honoring reduced motion within each SVG.
+    for name, paint in [('hero', observatory.hero), ('trace', plates.trace), ('gate', plates.gate)]:
+        for suffix, compact in [('',False), ('-small',True)]:
+            drawing = paint(compact)
+            sheets[name+suffix] = drawing
+            sheets[name+suffix+'-still'] = re.sub(r'<style>.*?</style>', '', drawing, flags=re.S)
     files = {README:new_text, STATE:json.dumps(state,sort_keys=True,indent=2)+'\n'}
     for name, body in sheets.items():
         ElementTree.fromstring(body)

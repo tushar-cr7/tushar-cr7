@@ -5,9 +5,9 @@
 <text x="814" y="36" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="600" letter-spacing="0" text-anchor="end" fill="#061119">POLICY CHECK</text>
 <path d="M26 51H286M554 51H814" fill="none" stroke="#978e72" stroke-width="1" />
 <text x="26" y="108" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="700" letter-spacing="-2" text-anchor="start" fill="#061119">2 hours</text>
-<text x="28" y="139" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" letter-spacing="0" text-anchor="start" fill="#061119">since last retry</text>
+<text x="28" y="143" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" letter-spacing="0" text-anchor="start" fill="#061119">since last retry</text>
 <text x="812" y="108" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="700" letter-spacing="-2" text-anchor="end" fill="#ae3614">Blocked</text>
-<text x="812" y="139" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" letter-spacing="0" text-anchor="end" fill="#061119">record denial</text>
+<text x="812" y="143" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" letter-spacing="0" text-anchor="end" fill="#061119">record denial</text>
 <ellipse cx="452" cy="113" rx="65" ry="90" fill="#061119" stroke="#faeac9" stroke-width="1.8"/>
 <ellipse cx="445" cy="113" rx="65" ry="90" fill="#061119" stroke="#faeac9" stroke-width="1.8"/>
 <ellipse cx="438" cy="113" rx="65" ry="90" fill="#061119" stroke="#faeac9" stroke-width="1.8"/>
@@ -76,6 +76,6 @@
 <path d="M516 113C574 113 563 171 627 171H813" fill="none" stroke="#ae3614" stroke-width="3" stroke-dasharray="7 6"/>
 <path d="M804 162L814 171L804 180" fill="none" stroke="#ae3614" stroke-width="4" />
 <text x="421" y="238" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" letter-spacing="0" text-anchor="middle" fill="#061119">6 h cooldown</text>
-<text x="27" y="231" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" letter-spacing="0" text-anchor="start" fill="#061119">XGBoost</text>
-<text x="813" y="231" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" letter-spacing="0" text-anchor="end" fill="#061119">Audit log</text>
+<text x="27" y="238" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" letter-spacing="0" text-anchor="start" fill="#061119">XGBoost</text>
+<text x="813" y="238" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" letter-spacing="0" text-anchor="end" fill="#061119">Audit log</text>
 </svg>

@@ -14,7 +14,7 @@ The first command runs offline tests. The second checks that the committed snaps
 ## Artwork
 
 - `observatory.py` draws the custom lettering, mountain strata, telescope and closing landscape. Fixed seeds keep the ridges and stars reproducible.
-- `plates.py` draws the two project examples, the technology routes and the daily activity. The two denser diagrams have narrow alternatives for small screens. The SVGs need no scripts, external fonts or images. Motion runs only with a no-preference media query.
+- `plates.py` draws the two project examples, the technology routes and the daily activity. Narrow screens use separate artwork. The SVGs need no scripts, external fonts or images. Only browsers reporting no motion preference select animated files. Every moving illustration also has a static fallback without CSS.
 - The trace uses [the release's held-out JUnit records](https://github.com/tushar-cr7/heisenscope/tree/v0.1.0/eval/data/heldout). Filter history `h00` to the test named “returns the primary response before the fallback” and order by run index. Failures occur at 7 and 12. The percentages in the text refer to the [separate 1% noise experiment](https://github.com/tushar-cr7/heisenscope/blob/v0.1.0/eval/results.md), at ten runs.
 - The policy drawing illustrates the [six-hour default](https://github.com/tushar-cr7/REVORA/blob/main/backend/app/domain/policy.py). The two-hour example is illustrative. No payment event was observed.
 - The previous generator and contribution workflow are retained as inactive `.disabled` files. The old theme folders remain available for historical README links.

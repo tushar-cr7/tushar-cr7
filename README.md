@@ -1,6 +1,11 @@
-<img width="100%" src="./assets/sky/hero.svg" alt="Tushar Joshi. Backend engineering and developer tools. A radio telescope receives a signal above a mountain ridge at sunset." />
+<picture>
+  <source media="(max-width: 650px) and (prefers-reduced-motion: no-preference)" srcset="./assets/sky/hero-small.svg" />
+  <source media="(max-width: 650px)" srcset="./assets/sky/hero-small-still.svg" />
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/sky/hero.svg" />
+  <img width="100%" src="./assets/sky/hero-still.svg" alt="Tushar Joshi. Backend engineering and developer tools. A radio telescope receives a signal above a mountain ridge at sunset." />
+</picture>
 
-I'm **Tushar Joshi**, a third-year B.Tech Computer Science and Engineering (Core) student at SRM Institute of Science and Technology, class of 2028. I'm looking for a **Summer 2027 software or backend engineering internship**.
+I’m **Tushar Joshi**, looking for a **Summer 2027 software or backend engineering internship**. I’m a third-year B.Tech Computer Science and Engineering (Core) student at SRM Institute of Science and Technology, class of 2028.
 
 I build tools that help people decide when to retry. [Heisenscope](https://github.com/tushar-cr7/heisenscope) looks for flaky tests in CI. [REVORA](https://github.com/tushar-cr7/REVORA) checks whether a payment retry should even happen.
 
@@ -10,11 +15,16 @@ I build tools that help people decide when to retry. [Heisenscope](https://githu
 
 **Would you trust the next green build?** In this [Flaky Zoo](https://github.com/tushar-cr7/heisenscope-flaky-zoo) experiment, the same scheduling test failed on runs 7 and 12. The code never changed.
 
-<img width="100%" src="./assets/sky/trace.svg" alt="Twenty runs of the synthetic scheduling test. The first failure raised suspicion. The second met the Bayesian threshold for a flaky label." />
+<picture>
+  <source media="(max-width: 650px) and (prefers-reduced-motion: no-preference)" srcset="./assets/sky/trace-small.svg" />
+  <source media="(max-width: 650px)" srcset="./assets/sky/trace-small-still.svg" />
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/sky/trace.svg" />
+  <img width="100%" src="./assets/sky/trace-still.svg" alt="Twenty runs of the synthetic scheduling test. The first failure raised suspicion. The second met the Bayesian threshold for a flaky label." />
+</picture>
 
-I built an open-source GitHub Action and API that parse JUnit reports from Jest and Vitest. A Bayesian model compares passes and failures on the same commit, keeping different environments separate. The React dashboard shows the runs behind each label.
+I built an open-source GitHub Action that uploads Jest and Vitest reports to an API that parses JUnit XML. A Bayesian model compares passes and failures on the same commit, keeping different environments separate. The React dashboard shows the runs behind each label.
 
-**The tradeoff** came out in a [held-out benchmark](https://github.com/tushar-cr7/heisenscope/blob/v0.1.0/eval/results.md). With 10 runs per test and 1% injected noise, the model cut the false-positive rate from **7.4% to 0.3%** compared with a fail-then-pass rule. Recall fell from 98.1% to 91.1%.
+I measured the tradeoff in a [held-out benchmark](https://github.com/tushar-cr7/heisenscope/blob/v0.1.0/eval/results.md). With 10 runs per test and 1% injected noise, the model cut the false-positive rate from **7.4% to 0.3%** compared with a fail-then-pass rule. Recall fell from 98.1% to 91.1%.
 
 <details>
 <summary><b>What happens if the queue goes down or a score goes stale?</b></summary>
@@ -33,7 +43,12 @@ The trace above replays “returns the primary response before the fallback” f
 
 **AI for intelligence. Rules for control.** A payment retry can have the highest expected value and still be too early. Here’s what happens two hours after the last attempt.
 
-<img width="100%" src="./assets/sky/gate.svg" alt="A proposed retry hits the six-hour cooldown. REVORA blocks the request and logs the denial." />
+<picture>
+  <source media="(max-width: 650px) and (prefers-reduced-motion: no-preference)" srcset="./assets/sky/gate-small.svg" />
+  <source media="(max-width: 650px)" srcset="./assets/sky/gate-small-still.svg" />
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/sky/gate.svg" />
+  <img width="100%" src="./assets/sky/gate-still.svg" alt="A proposed retry hits the six-hour cooldown. REVORA blocks the request and logs the denial." />
+</picture>
 
 I trained an XGBoost model on synthetic data to estimate recovery probability. The decision engine ranks actions by expected value. Before execution, a separate policy engine checks the attempt ledger again. Missing inputs block the action.
 

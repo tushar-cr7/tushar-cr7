@@ -6,15 +6,15 @@ from math import cos, sin, pi
 from observatory import BONE, INK, MINT, NIGHT, ORANGE, SAND, dot, label, path, svg
 
 
-def trace():
+def trace(compact=False):
     # heisenscope v0.1.0, eval/data/heldout/inputs.ndjson.gz, h00, tests/scheduling.test.js
     # "returns the primary response before the fallback" at b4d61ad.
     runs = 'PPPPPPFPPPPFPPPPPPPP'
     a = ['<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">'
          '<path d="M20 0H0V20" fill="none" stroke="#243b41" stroke-width="1"/></pattern></defs>',
          path("M0 0H840V252H0Z", "url(#grid)"),
-         label(28,39,"20 runs on one commit",29),
-         label(812,38,"FLAKY ZOO / H00",21,MINT,"end",mono=True),
+         label(28,40,"20 runs on one commit",35 if compact else 29),
+         label(812,39,"H00" if compact else "FLAKY ZOO / H00",29 if compact else 21,MINT,"end",mono=True),
          path("M26 60H814M26 198H814",stroke="#50716f")]
     d = "M20 165"
     for i, outcome in enumerate(runs):
@@ -27,10 +27,10 @@ def trace():
             a.append(path(f'M{x} 109V200',stroke=ORANGE,width=1.4,extra='stroke-dasharray="3 5"'))
             a.append(path(f'M{x} 89l11 11-11 11-11-11Z',ORANGE))
             side = -1 if i == 6 else 1
-            a.append(label(x+side*22,108,"Suspected" if i == 6 else "Flaky",27,'#ff9863',
+            a.append(label(x+side*22,108,"Suspected" if i == 6 else "Flaky",34 if compact else 27,'#ff9863',
                            'end' if side < 0 else 'start',700))
         if i in (0, 6, 11, 19):
-            a.append(label(x,232,f'{i+1:02}',22,BONE,'middle',mono=True))
+            a.append(label(x,236,f'{i+1:02}',30 if compact else 22,BONE,'middle',mono=True))
     a += [path(d+'H820',stroke=MINT,width=3,extra='stroke-linejoin="round"'),
           '<g class="scan">'+path('M40 62V197',stroke=MINT,width=2)+
           path('M33 62H47L40 71Z',MINT)+'</g>']
@@ -40,15 +40,16 @@ def trace():
                '.scan{animation:scan 8s linear infinite}')
 
 
-def gate():
+def gate(compact=False):
     # An example from the six-hour retry cooldown in backend/app/domain/policy.py.
     rust = '#ae3614'
-    a = [label(26,36,'RETRY REQUEST',21,INK,mono=True),label(814,36,'POLICY CHECK',21,INK,'end',mono=True),
+    a = [label(26,36,'RETRY REQUEST',29 if compact else 21,INK,mono=True),
+         label(814,36,'POLICY CHECK',29 if compact else 21,INK,'end',mono=True),
          path('M26 51H286M554 51H814',stroke='#978e72'),
          label(26,108,'2 hours',48,INK,weight=700,spacing=-2),
-         label(28,139,'since last retry',24,INK,weight=400),
+         label(28,143,'since last retry',30 if compact else 24,INK,weight=400),
          label(812,108,'Blocked',48,rust,'end',700,spacing=-2),
-         label(812,139,'record denial',24,INK,'end',400)]
+         label(812,143,'record denial',30 if compact else 24,INK,'end',400)]
     # Aperture housing. The request ends at the shutter. Only the audit trace continues.
     for x in range(452,394,-7):
         a.append(f'<ellipse cx="{x}" cy="113" rx="65" ry="90" fill="{INK}" stroke="{SAND}" stroke-width="1.8"/>')
@@ -68,9 +69,9 @@ def gate():
           dot(393,113,22,ORANGE),path('M381 113H405',stroke=INK,width=6),
           path('M516 113C574 113 563 171 627 171H813',stroke=rust,width=3,extra='stroke-dasharray="7 6"'),
           path('M804 162L814 171L804 180',stroke=rust,width=4),
-          label(421,238,'6 h cooldown',25,INK,'middle',700),
-          label(27,231,'XGBoost',23,INK,weight=700),
-          label(813,231,'Audit log',23,INK,'end',700)]
+          label(421,238,'6 h cooldown',32 if compact else 25,INK,'middle',700),
+          label(27,238,'XGBoost',32 if compact else 23,INK,weight=700),
+          label(813,238,'Audit log',32 if compact else 23,INK,'end',700)]
     return svg('Example retry two hours after the last attempt. The six-hour cooldown blocks it and the denial is logged.',
                840,261,SAND,a,
                '@keyframes retry{0%{stroke-dashoffset:9}54%,100%{stroke-dashoffset:-100}}'
@@ -79,7 +80,7 @@ def gate():
 
 def routes(compact=False):
     # One line per system. Matching station shapes keep the routes distinct without color.
-    w, h = (480,470) if compact else (840,320)
+    w, h = (480,452) if compact else (840,344)
     routes = [('Heisenscope',('TypeScript','Express','MongoDB','Vitest'),MINT),
               ('REVORA',('Python','FastAPI','PostgreSQL','pytest'),'#ff9162'),
               ('DailyFlow',('TypeScript','Electron','SQLite','Vitest'),'#fbd680')]

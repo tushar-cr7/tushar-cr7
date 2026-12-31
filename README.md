@@ -4,18 +4,21 @@
 
 [Email me](mailto:tusharrjoshi2007@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tushar-joshi007/) · [LeetCode](https://leetcode.com/u/Tusharr_07/)
 
+<div align="center">
 <a href="./night-shift/01.md"><picture>
   <source media="(max-width: 650px) and (prefers-reduced-motion: no-preference)" srcset="./assets/night/start-small.svg" />
   <source media="(max-width: 650px)" srcset="./assets/night/start-small-still.svg" />
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/night/start.svg" />
   <img width="100%" src="./assets/night/start-still.svg" alt="Play Night Shift, a three-stop engineering game on GitHub." />
 </picture></a>
+</div>
 
 [**Play Night Shift**](./night-shift/01.md) and make three engineering decisions before sunrise. Or jump straight to a project.
 
 <p align="center"><a href="#heisenscope"><img width="32%" alt="Jump to Heisenscope" src="./assets/night/scope-stop.svg" /></a> <a href="#revora"><img width="32%" alt="Jump to REVORA" src="./assets/night/vault-stop.svg" /></a> <a href="#dailyflow"><img width="32%" alt="Jump to DailyFlow" src="./assets/night/room-stop.svg" /></a></p>
 
-<a name="heisenscope"></a>
+<div><a name="heisenscope"></a></div>
+
 <a href="https://github.com/tushar-cr7/heisenscope"><img width="100%" src="./assets/night/scope.webp" alt="Heisenscope, open-source flaky-test detection for GitHub Actions. Open source repository." /></a>
 
 ### Heisenscope · Can I trust a green rerun?
@@ -47,7 +50,8 @@ Repository-scoped tokens separate upload, read and management access. Only a nam
 
 [Source](https://github.com/tushar-cr7/heisenscope) · [v0.1.0 release](https://github.com/tushar-cr7/heisenscope/releases/tag/v0.1.0) · [Local demo](https://github.com/tushar-cr7/heisenscope/tree/v0.1.0#try-the-demo) · [Passing CI run](https://github.com/tushar-cr7/heisenscope/actions/runs/52720667918)
 
-<a name="revora"></a>
+<div><a name="revora"></a></div>
+
 <a href="https://github.com/tushar-cr7/REVORA"><img width="100%" src="./assets/night/vault.webp" alt="Visit REVORA, a revenue recovery project with policy controls." /></a>
 
 ### REVORA · Should we retry a payment?
@@ -79,7 +83,8 @@ Merchant workspaces are recommendation-only. Authentication and a live payment-p
 
 [Source](https://github.com/tushar-cr7/REVORA) · [Policy rules](https://github.com/tushar-cr7/REVORA/blob/main/backend/app/domain/policy.py) · [Execution service](https://github.com/tushar-cr7/REVORA/blob/main/backend/app/services/execution_service.py)
 
-<a name="dailyflow"></a>
+<div><a name="dailyflow"></a></div>
+
 <a href="https://github.com/tushar-cr7/DailyFlow"><img width="100%" src="./assets/night/room.webp" alt="Visit DailyFlow, a local-first Windows planner." /></a>
 
 ### DailyFlow · Where does my day go?

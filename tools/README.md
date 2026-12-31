@@ -1,4 +1,4 @@
-# Maintaining the observatory
+# Maintaining Night Shift
 
 Run these commands at the repository root with Python 3.12 or newer. The renderer uses only the standard library.
 
@@ -13,10 +13,12 @@ The first command runs offline tests. The second checks that the committed snaps
 
 ## Artwork
 
-- `observatory.py` draws the custom lettering, mountain strata, telescope and closing landscape. Fixed seeds keep the ridges and stars reproducible.
-- `plates.py` draws the two project examples, the technology routes and the daily activity. Narrow screens use separate artwork. The SVGs need no scripts, external fonts or images. Only browsers reporting no motion preference select animated files. Every moving illustration also has a static fallback without CSS.
+- Four original pixel art illustrations are checked in as WebP files under `assets/night/`. The generator does not rewrite them. No image API or paid service runs in CI.
+- `night.py` draws the skyline, train, links, route map, scene indicators, animated examples and activity charts. The pixel font uses five-bit rows. Stars and windows use fixed seeds. The SVGs are self-contained, and each animation has a CSS-free still for reduced motion.
+- The [game](../night-shift/01.md) is a branch of ordinary Markdown pages. A choice links to the next stop or a retry page with an explanation. The URL represents the current step. There is no script, score database, authentication or tracking. The stories are fictional and never send a payment, change a build or touch a backup.
+- Both graphical and text choices must lead to the same destination. The tests check every answer, retry and local asset reference. To change a button label, update both the button in `night.py` and its alternative text and text link in `night-shift/`.
 - The trace uses [the release's held-out JUnit records](https://github.com/tushar-cr7/heisenscope/tree/v0.1.0/eval/data/heldout). Filter history `h00` to the test named “returns the primary response before the fallback” and order by run index. Failures occur at 7 and 12. The percentages in the text refer to the [separate 1% noise experiment](https://github.com/tushar-cr7/heisenscope/blob/v0.1.0/eval/results.md), at ten runs.
-- The policy drawing illustrates the [six-hour default](https://github.com/tushar-cr7/REVORA/blob/main/backend/app/domain/policy.py). The two-hour example is illustrative. No payment event was observed.
+- The policy drawing illustrates the [six-hour default](https://github.com/tushar-cr7/REVORA/blob/main/backend/app/domain/policy.py). The DailyFlow diagram follows a task through the [IPC handler](https://github.com/tushar-cr7/DailyFlow/blob/main/src/main/ipc/taskHandler.ts).
 - The previous generator and contribution workflow are retained as inactive `.disabled` files. The old theme folders remain available for historical README links.
 
 ## Refresh

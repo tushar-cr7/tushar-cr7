@@ -12,13 +12,12 @@ import sys
 import urllib.request
 from xml.etree import ElementTree
 
-import observatory
-import plates
+import night
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE = ROOT / 'data/state.json'
 README = ROOT / 'README.md'
-OUT = ROOT / 'assets/sky'
+OUT = ROOT / 'assets/night'
 GH_USER, LC_USER = 'tushar-cr7', 'Tusharr_07'
 START, END = '<!-- telemetry:start -->', '<!-- telemetry:end -->'
 
@@ -149,15 +148,19 @@ def render(state, readme):
     if readme.count(START) != 1 or readme.count(END) != 1 or readme.index(END) < readme.index(START):
         raise ValueError('missing, reversed or duplicate telemetry markers')
     new_text = readme.split(START)[0]+START+'\n'+summary(state)+'\n'+END+readme.split(END)[1]
-    sheets = {'routes':plates.routes(), 'routes-small':plates.routes(True),
-              'activity':plates.activity(state), 'activity-small':plates.activity(state,True),
-              'close':observatory.close()}
-    # Prefer static files at the HTML level as well as honoring reduced motion within each SVG.
-    for name, paint in [('hero', observatory.hero), ('trace', plates.trace), ('gate', plates.gate)]:
-        for suffix, compact in [('',False), ('-small',True)]:
-            drawing = paint(compact)
-            sheets[name+suffix] = drawing
-            sheets[name+suffix+'-still'] = re.sub(r'<style>.*?</style>', '', drawing, flags=re.S)
+    sheets = {'activity':night.activity(state), 'activity-small':night.activity(state,True),
+              'routes':night.routes(), 'routes-small':night.routes(True), 'dawn':night.rail(True,dawn=True),
+              'start':night.rail(), 'start-small':night.rail(compact=True), 'finish':night.rail(True),
+              'goal':night.goal(), 'lost':night.lost()}
+    for i, key in enumerate(('scope','vault','room')):
+        sheets[key+'-stop'] = night.stop(i)
+        sheets[key+'-flow'] = night.flow(i)
+        sheets[key+'-progress'] = night.progress(i)
+        for option in ('A','B'):
+            sheets[key+'-'+option] = night.button(i,option)
+    for name,body in list(sheets.items()):
+        if '@keyframes' in body:
+            sheets[name+'-still'] = re.sub(r'<style>.*?</style>', '', body, flags=re.S)
     files = {README:new_text, STATE:json.dumps(state,sort_keys=True,indent=2)+'\n'}
     for name, body in sheets.items():
         ElementTree.fromstring(body)

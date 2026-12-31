@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="80" viewBox="0 0 720 80" role="img" aria-labelledby="title"><title id="title">Stop 1 of 3</title>
+
+<path fill="#090a27" d="M0 0h720v80h-720Z"/>
+<path fill="#493975" d="M26 36h663v4h-663Z"/>
+<path fill="#090a27" d="M15 24h206v28h-206Z"/>
+<path fill="#52eef8" d="M24 29h16v16h-16Z"/>
+<path fill="#090a27" d="M28 33h8v8h-8Z"/>
+<text x="51" y="44" font-family="Consolas,Menlo,monospace" font-size="23" font-weight="700" text-anchor="start" fill="#fff5dc">Scope</text>
+<path fill="#52eef8" d="M15 63h146v4h-146Z"/>
+<path fill="#090a27" d="M243 24h206v28h-206Z"/>
+<path fill="#575683" d="M252 29h16v16h-16Z"/>
+<path fill="#090a27" d="M256 33h8v8h-8Z"/>
+<text x="279" y="44" font-family="Consolas,Menlo,monospace" font-size="23" font-weight="700" text-anchor="start" fill="#c7c4ff">Vault</text>
+<path fill="#090a27" d="M471 24h206v28h-206Z"/>
+<path fill="#575683" d="M480 29h16v16h-16Z"/>
+<path fill="#090a27" d="M484 33h8v8h-8Z"/>
+<text x="507" y="44" font-family="Consolas,Menlo,monospace" font-size="23" font-weight="700" text-anchor="start" fill="#c7c4ff">Home</text>
+</svg>

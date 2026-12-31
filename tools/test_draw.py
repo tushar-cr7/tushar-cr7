@@ -7,13 +7,15 @@ from unittest.mock import patch
 from xml.etree import ElementTree
 
 import draw
-from plates import series
+from night import series
 
 
 class Profile(unittest.TestCase):
     def setUp(self):
         self.data = json.loads(draw.STATE.read_text(encoding='utf-8'))
         self.text = draw.README.read_text(encoding='utf-8')
+        self.story = {p.name:p.read_text(encoding='utf-8') for p in
+                      (draw.ROOT/'night-shift').glob('*.md')}
         self.now = datetime(2027, 1, 1, 8, 30, tzinfo=timezone.utc)
 
     def test_static_and_motion(self):
@@ -23,7 +25,7 @@ class Profile(unittest.TestCase):
         for file, body in files.items():
             if file.suffix != '.svg':
                 continue
-            self.assertIn('./assets/sky/'+file.name, self.text)
+            self.assertIn('/assets/night/'+file.name, self.text+''.join(self.story.values()))
             root = ElementTree.fromstring(body)
             self.assertTrue(root.find('{*}title').text)
             for el in root.iter():
@@ -32,11 +34,38 @@ class Profile(unittest.TestCase):
             if '@keyframes' in body:
                 motion.add(file.stem)
                 self.assertIn('prefers-reduced-motion:no-preference', body)
-        self.assertEqual(motion, {name+suffix for name in ('trace','hero','gate') for suffix in ('','-small')})
+        self.assertEqual(motion, {'start','start-small','finish','dawn','goal','scope-flow','vault-flow','room-flow'})
         for name in motion:
             self.assertNotIn('<style>', files[draw.OUT/(name+'-still.svg')])
-        for file in re.findall(r'(?:src|srcset)="\./(.*?)"',self.text):
-            self.assertIn(draw.ROOT / file, files)
+
+    def test_links_and_images(self):
+        for page in [draw.README, *(draw.ROOT/'night-shift').glob('*.md')]:
+            text = page.read_text(encoding='utf-8')
+            for tag in re.findall(r'<img [^>]+>',text):
+                self.assertIn('alt="', tag)
+            for url in re.findall(r'(?:src|srcset|href)="([^"]+)"|\]\(([^)]+)\)',text):
+                dest = ''.join(url)
+                if dest.startswith(('https://','mailto:')):
+                    continue
+                if dest.startswith('#'):
+                    self.assertIn('name="'+dest[1:]+'"',text)
+                    continue
+                target=(page.parent/dest).resolve()
+                self.assertTrue(target.is_relative_to(draw.ROOT) and target.is_file(),dest)
+        self.assertLess(sum(f.stat().st_size for f in draw.OUT.glob('*.webp')),2_000_000)
+
+    def test_every_choice_and_retry(self):
+        self.assertIn('href="./night-shift/01.md"',self.text)
+        for n,answer in enumerate('BAB',1):
+            page = self.story[f'0{n}.md']
+            next_page = f'0{n+1}.md' if n<3 else 'rooftop.md'
+            for choice in 'AB':
+                dest = next_page if choice==answer else f'retry-0{n}.md'
+                self.assertIn(f'](./{dest})',page)
+                self.assertRegex(page,rf'href="\./{re.escape(dest)}"><img [^>]+-{choice}\.svg')
+            self.assertIn(f'**Stop {n} clear.**',self.story[next_page])
+            self.assertIn(f'[Try again](./0{n}.md)',self.story[f'retry-0{n}.md'])
+        self.assertIn('[Play again](./01.md)',self.story['rooftop.md'])
 
     def test_markers(self):
         for malformed in ('', self.text+draw.END, draw.END+draw.START):

@@ -1,97 +1,128 @@
-<picture>
-  <source media="(max-width: 650px) and (prefers-reduced-motion: no-preference)" srcset="./assets/sky/hero-small.svg" />
-  <source media="(max-width: 650px)" srcset="./assets/sky/hero-small-still.svg" />
-  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/sky/hero.svg" />
-  <img width="100%" src="./assets/sky/hero-still.svg" alt="Tushar Joshi. Backend engineering and developer tools. A radio telescope receives a signal above a mountain ridge at sunset." />
-</picture>
+<img width="100%" src="./assets/night/title.webp" alt="Tushar Joshi. A player in an 07 jersey and an orange cat watch the last train cross the city." />
 
-I’m **Tushar Joshi**, looking for a **Summer 2027 software or backend engineering internship**. I’m a third-year B.Tech Computer Science and Engineering (Core) student at SRM Institute of Science and Technology, class of 2028.
-
-I build tools that help people decide when to retry. [Heisenscope](https://github.com/tushar-cr7/heisenscope) looks for flaky tests in CI. [REVORA](https://github.com/tushar-cr7/REVORA) checks whether a payment retry should even happen.
+**I’m Tushar Joshi. I build backend systems and developer tools.** I’m looking for a **Summer 2027 software engineering internship**. I’m a third-year B.Tech Computer Science and Engineering (Core) student at SRM Institute of Science and Technology, class of 2028.
 
 [Email me](mailto:tusharrjoshi2007@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tushar-joshi007/) · [LeetCode](https://leetcode.com/u/Tusharr_07/)
 
-## Heisenscope · CI reliability
+<a href="./night-shift/01.md"><picture>
+  <source media="(max-width: 650px) and (prefers-reduced-motion: no-preference)" srcset="./assets/night/start-small.svg" />
+  <source media="(max-width: 650px)" srcset="./assets/night/start-small-still.svg" />
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/night/start.svg" />
+  <img width="100%" src="./assets/night/start-still.svg" alt="Play Night Shift, a three-stop engineering game on GitHub." />
+</picture></a>
 
-**Would you trust the next green build?** In this [Flaky Zoo](https://github.com/tushar-cr7/heisenscope-flaky-zoo) experiment, the same scheduling test failed on runs 7 and 12. The code never changed.
+[**Play Night Shift**](./night-shift/01.md) and make three engineering decisions before sunrise. Or jump straight to a project.
 
-<picture>
-  <source media="(max-width: 650px) and (prefers-reduced-motion: no-preference)" srcset="./assets/sky/trace-small.svg" />
-  <source media="(max-width: 650px)" srcset="./assets/sky/trace-small-still.svg" />
-  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/sky/trace.svg" />
-  <img width="100%" src="./assets/sky/trace-still.svg" alt="Twenty runs of the synthetic scheduling test. The first failure raised suspicion. The second met the Bayesian threshold for a flaky label." />
-</picture>
+<p align="center"><a href="#heisenscope"><img width="32%" alt="Jump to Heisenscope" src="./assets/night/scope-stop.svg" /></a> <a href="#revora"><img width="32%" alt="Jump to REVORA" src="./assets/night/vault-stop.svg" /></a> <a href="#dailyflow"><img width="32%" alt="Jump to DailyFlow" src="./assets/night/room-stop.svg" /></a></p>
 
-I built an open-source GitHub Action that uploads Jest and Vitest reports to an API that parses JUnit XML. A Bayesian model compares passes and failures on the same commit, keeping different environments separate. The React dashboard shows the runs behind each label.
+<a name="heisenscope"></a>
+<a href="https://github.com/tushar-cr7/heisenscope"><img width="100%" src="./assets/night/scope.webp" alt="Heisenscope, open-source flaky-test detection for GitHub Actions. Open source repository." /></a>
 
-I measured the tradeoff in a [held-out benchmark](https://github.com/tushar-cr7/heisenscope/blob/v0.1.0/eval/results.md). With 10 runs per test and 1% injected noise, the model cut the false-positive rate from **7.4% to 0.3%** compared with a fail-then-pass rule. Recall fell from 98.1% to 91.1%.
+### Heisenscope · Can I trust a green rerun?
+
+One scheduling test failed on runs **7 and 12** of 20. Same code, same environment. I built [Heisenscope](https://github.com/tushar-cr7/heisenscope) to show the history behind a flaky label. Its GitHub Action uploads Jest and Vitest JUnit reports to an Express API. A Bayesian model compares stable, broken and intermittent behavior.
 
 <details>
-<summary><b>What happens if the queue goes down or a score goes stale?</b></summary>
+<summary><b>Replay all 20 runs</b> · See what changed at run 12</summary>
 
-MongoDB stores the reports. Redis and BullMQ wake the scoring worker, which can recover pending work after an outage. The API separates upload, read and management tokens by repository.
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/night/scope-flow.svg" />
+  <img width="100%" src="./assets/night/scope-flow-still.svg" alt="A sweep over 20 test executions from one commit. Only runs 7 and 12 failed." />
+</picture>
 
-Only a named operator can quarantine a test. It keeps running. If a score is stale or the report is incomplete, the [quarantine gate](https://github.com/tushar-cr7/heisenscope/blob/v0.1.0/docs/adr/007-quarantine.md) leaves the build failing.
+The first failure raised suspicion. With the second failure and ten passes, the test crossed the [model’s threshold](https://github.com/tushar-cr7/heisenscope/blob/v0.1.0/docs/adr/005-scoring.md). This is a recorded [Flaky Zoo](https://github.com/tushar-cr7/heisenscope-flaky-zoo) experiment, cohort `h00`, for “returns the primary response before the fallback.”
 
-The trace above replays “returns the primary response before the fallback” from cohort `h00`. The benchmark uses 40 synthetic Jest tests. [Reproduce the evaluation](https://github.com/tushar-cr7/heisenscope/tree/v0.1.0/eval) or [inspect the scoring model](https://github.com/tushar-cr7/heisenscope/blob/v0.1.0/docs/adr/005-scoring.md).
+In a **separate synthetic benchmark** with ten runs per test and 1% injected noise, the model’s false-positive rate was **0.3%** versus **7.4%** for a fail-then-pass rule. The cost was lower recall, 91.1% versus 98.1%. [Read the results](https://github.com/tushar-cr7/heisenscope/blob/v0.1.0/eval/results.md) · [Reproduce them](https://github.com/tushar-cr7/heisenscope/tree/v0.1.0/eval)
 
 </details>
 
-[Source](https://github.com/tushar-cr7/heisenscope) · [v0.1.0 release](https://github.com/tushar-cr7/heisenscope/releases/tag/v0.1.0) · [Local demo](https://github.com/tushar-cr7/heisenscope/tree/v0.1.0#try-the-demo) · [CI run](https://github.com/tushar-cr7/heisenscope/actions/runs/52720667918)
+<details>
+<summary><b>Disconnect Redis</b> · What survives?</summary>
 
-## REVORA · Revenue recovery
+MongoDB holds the reports. Redis and BullMQ wake the worker, which can pick up pending work after an outage. The React dashboard shows executions by commit and environment.
 
-**AI for intelligence. Rules for control.** A payment retry can have the highest expected value and still be too early. Here’s what happens two hours after the last attempt.
+Repository-scoped tokens separate upload, read and management access. Only a named operator can quarantine a test. It keeps running, and the [gate](https://github.com/tushar-cr7/heisenscope/blob/v0.1.0/docs/adr/007-quarantine.md) preserves a failure if the report is incomplete or the score is stale.
 
-<picture>
-  <source media="(max-width: 650px) and (prefers-reduced-motion: no-preference)" srcset="./assets/sky/gate-small.svg" />
-  <source media="(max-width: 650px)" srcset="./assets/sky/gate-small-still.svg" />
-  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/sky/gate.svg" />
-  <img width="100%" src="./assets/sky/gate-still.svg" alt="A proposed retry hits the six-hour cooldown. REVORA blocks the request and logs the denial." />
-</picture>
+</details>
 
-I trained an XGBoost model on synthetic data to estimate recovery probability. The decision engine ranks actions by expected value. Before execution, a separate policy engine checks the attempt ledger again. Missing inputs block the action.
+[Source](https://github.com/tushar-cr7/heisenscope) · [v0.1.0 release](https://github.com/tushar-cr7/heisenscope/releases/tag/v0.1.0) · [Local demo](https://github.com/tushar-cr7/heisenscope/tree/v0.1.0#try-the-demo) · [Passing CI run](https://github.com/tushar-cr7/heisenscope/actions/runs/52720667918)
 
-**Payments are simulated.** FastAPI accepts normalized events and PostgreSQL deduplicates them. Those events can open cases but can’t trigger payments. The Next.js dashboard includes an audit log.
+<a name="revora"></a>
+<a href="https://github.com/tushar-cr7/REVORA"><img width="100%" src="./assets/night/vault.webp" alt="Visit REVORA, a revenue recovery project with policy controls." /></a>
+
+### REVORA · Should we retry a payment?
+
+**AI for intelligence. Rules for control.** I trained XGBoost on synthetic data to estimate recovery probability. [REVORA](https://github.com/tushar-cr7/REVORA) ranks actions by expected value, then rechecks policy against the current attempt ledger. **Payment execution is simulated.**
 
 <details>
-<summary><b>How does REVORA handle a duplicate request?</b></summary>
+<summary><b>Request a retry after two hours</b> · Follow the decision</summary>
 
-The executor locks the case and checks a scoped idempotency key and request fingerprint. It records the reservation before calling the simulator outside the transaction. A replay can return the stored result. A denied request commits its audit entry before the API returns the error.
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/night/vault-flow.svg" />
+  <img width="100%" src="./assets/night/vault-flow-still.svg" alt="A retry request at two hours stops at the six-hour cooldown gate." />
+</picture>
 
-[PostgreSQL execution tests](https://github.com/tushar-cr7/REVORA/blob/main/backend/tests/integration/test_postgres_execution.py) cover concurrent requests. Merchant workspaces are recommendation-only. Authentication and a live provider webhook remain open work.
+**Blocked.** Even if the retry ranks first, the default cooldown is six hours. The executor commits the denial to the audit trail before returning an error. Missing policy inputs also block execution. The Next.js dashboard exposes the audit history.
+
+</details>
+
+<details>
+<summary><b>Send the same request twice</b> · Inspect the PostgreSQL boundary</summary>
+
+FastAPI accepts normalized events. PostgreSQL deduplicates them before detection. A new event can open a case, but it can’t initiate a payment.
+
+For an executable demo case, the service locks the case, checks a scoped idempotency key and request fingerprint, then reserves the attempt. The simulator runs outside the transaction. Replaying a completed request with the same key and payload returns its recorded result.
+
+Merchant workspaces are recommendation-only. Authentication and a live payment-provider webhook remain future work. [Concurrency tests](https://github.com/tushar-cr7/REVORA/blob/main/backend/tests/integration/test_postgres_execution.py)
 
 </details>
 
 [Source](https://github.com/tushar-cr7/REVORA) · [Policy rules](https://github.com/tushar-cr7/REVORA/blob/main/backend/app/domain/policy.py) · [Execution service](https://github.com/tushar-cr7/REVORA/blob/main/backend/app/services/execution_service.py)
 
-## DailyFlow · A local-first Windows planner
+<a name="dailyflow"></a>
+<a href="https://github.com/tushar-cr7/DailyFlow"><img width="100%" src="./assets/night/room.webp" alt="Visit DailyFlow, a local-first Windows planner." /></a>
 
-Pick one task for the day, run a focus session and review where the time went. I shipped [DailyFlow](https://github.com/tushar-cr7/DailyFlow) as a Windows installer. Its sandboxed React renderer calls a typed Electron bridge. The main process validates task requests and owns the local SQLite database.
+### DailyFlow · Where does my day go?
 
-[Windows release](https://github.com/tushar-cr7/DailyFlow/releases/tag/v.1.0.0) · [Product site](https://dailyflow-planner.vercel.app/) · [Migration and restore tests](https://github.com/tushar-cr7/DailyFlow/blob/main/tests/productionReliability.test.ts)
-
-## Tools behind the projects
-
-<picture>
-  <source media="(max-width: 650px)" srcset="./assets/sky/routes-small.svg" />
-  <img width="100%" src="./assets/sky/routes.svg" alt="Heisenscope uses TypeScript, Express, MongoDB and Vitest. REVORA uses Python, FastAPI, PostgreSQL and pytest. DailyFlow uses TypeScript, Electron, SQLite and Vitest." />
-</picture>
+I shipped [DailyFlow](https://github.com/tushar-cr7/DailyFlow) for Windows to plan around one priority, time a focus session and review the day. Tasks and session history stay on the device.
 
 <details>
-<summary><b>More work in databases, algorithms and graphics</b></summary>
+<summary><b>Save a task</b> · Trace it from React to SQLite</summary>
 
-- [StadiumPro](https://stadiumpro.netlify.app/home) brings football teams, players and stadium maintenance into one interface.
-- [A* pathfinding](https://a-star-algo-aii.netlify.app/) lets you draw walls and follow the search. My [C++ implementations](https://github.com/tushar-cr7/DSA-in-Cpp) include breadth-first and depth-first traversal.
-- [3D shearing](https://3d-shearing.netlify.app/) shows how changing a matrix changes a cube.
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/night/room-flow.svg" />
+  <img width="100%" src="./assets/night/room-flow-still.svg" alt="A task travels from the sandboxed React renderer over a typed IPC bridge to the main process and SQLite." />
+</picture>
+
+The sandboxed renderer has no Node access. A typed preload bridge exposes specific operations. The Electron main process validates task inputs and owns the database. Backups are validated before a restore, and the replacement runs inside one SQLite transaction.
 
 </details>
 
-## Recent activity
+[Windows installer](https://github.com/tushar-cr7/DailyFlow/releases/tag/v.1.0.0) · [Product site](https://dailyflow-planner.vercel.app/) · [Restore tests](https://github.com/tushar-cr7/DailyFlow/blob/main/tests/productionReliability.test.ts)
+
+## Under the hood
 
 <picture>
-  <source media="(max-width: 650px)" srcset="./assets/sky/activity-small.svg" />
-  <img width="100%" src="./assets/sky/activity.svg" alt="Daily counts across 12 weeks. Each row uses its own scale and ends on its last successful refresh. Totals and dates follow." />
+  <source media="(max-width: 650px)" srcset="./assets/night/routes-small.svg" />
+  <img width="100%" src="./assets/night/routes.svg" alt="Heisenscope uses TypeScript, Express, MongoDB and Vitest. REVORA uses Python, FastAPI, PostgreSQL and pytest. DailyFlow uses TypeScript, Electron, SQLite and Vitest." />
+</picture>
+
+<details>
+<summary><b>Take a detour</b> · Football, pathfinding and graphics</summary>
+
+- [StadiumPro](https://stadiumpro.netlify.app/home) brings teams, players and stadium maintenance together.
+- [A* pathfinding](https://a-star-algo-aii.netlify.app/) lets you draw walls and watch the search. My [C++ collection](https://github.com/tushar-cr7/DSA-in-Cpp) includes breadth-first and depth-first traversal.
+- [3D shearing](https://3d-shearing.netlify.app/) lets you change a matrix and see its effect on a cube.
+
+</details>
+
+## 84 days in the city
+
+Each building represents one day. Taller buildings mean more activity within that row.
+
+<picture>
+  <source media="(max-width: 650px)" srcset="./assets/night/activity-small.svg" />
+  <img width="100%" src="./assets/night/activity.svg" alt="GitHub project commits and LeetCode submissions over 84 days, with independent scales. Totals and refresh times follow." />
 </picture>
 
 <!-- telemetry:start -->
@@ -104,8 +135,11 @@ Pick one task for the day, run a focus session and review where the time went. I
 
 ## Summer 2027
 
-I’m especially interested in developer infrastructure, distributed systems and applied ML. If your team is working on a tough reliability problem, I’d love to hear about it.
+I’m looking for a software or backend engineering internship. I’d love to work on developer infrastructure, distributed systems or applied ML.
 
-**[tusharrjoshi2007@gmail.com](mailto:tusharrjoshi2007@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/tushar-joshi007/)
+**[tusharrjoshi2007@gmail.com](mailto:tusharrjoshi2007@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/tushar-joshi007/) · [Play Night Shift](./night-shift/01.md)
 
-<img width="100%" src="./assets/sky/close.svg" alt="" />
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/night/dawn.svg" />
+  <img width="100%" src="./assets/night/dawn-still.svg" alt="" />
+</picture>

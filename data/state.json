@@ -1,6 +1,6 @@
 {
   "github": {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "latest": {
       "date": "2026-12-30",
       "message": "Release Heisenscope v0.1.0 with CI ingestion, flaky-test scoring, evaluation, dashboard and quarantine",
@@ -77,13 +77,13 @@
       {
         "language": "Python",
         "name": "tushar-cr7",
-        "pushed_at": "2026-12-30"
+        "pushed_at": "2026-12-31"
       }
     ]
   },
   "leetcode": {
-    "active_days": 131,
-    "as_of": "2026-12-30",
+    "active_days": 132,
+    "as_of": "2026-12-31",
     "calendar": {
       "2026-07-24": 1,
       "2026-08-01": 2,
@@ -215,14 +215,15 @@
       "2026-12-26": 1,
       "2026-12-27": 1,
       "2026-12-28": 1,
-      "2026-12-29": 1
+      "2026-12-29": 1,
+      "2026-12-30": 1
     },
-    "easy": 70,
+    "easy": 71,
     "hard": 42,
     "languages": [
       [
         "C++",
-        123
+        124
       ],
       [
         "Python3",
@@ -231,7 +232,7 @@
     ],
     "max_streak": 27,
     "medium": 110,
-    "total": 222,
+    "total": 223,
     "year": 2026
   }
 }

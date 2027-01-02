@@ -129,7 +129,7 @@ Computer Science Engineering student at SRMIST focused on **software engineering
 </picture>
 
 <!-- telemetry:start -->
-<sub>LeetCode: <b>224</b> solved (72 easy · 110 medium · 42 hard) · C++ 125, Python3 100 · best 2027 streak 0 days · data to 2027-01-01 &nbsp;|&nbsp; GitHub: 14 public repos · latest commit <code>8c763da</code> in heisenscope on 2026-12-30</sub>
+<sub>LeetCode: <b>225</b> solved (73 easy · 110 medium · 42 hard) · C++ 126, Python3 100 · best 2027 streak 1 days · data to 2027-01-02 &nbsp;|&nbsp; GitHub: 14 public repos · latest commit <code>8c763da</code> in heisenscope on 2026-12-30</sub>
 <!-- telemetry:end -->
 
 <picture>
